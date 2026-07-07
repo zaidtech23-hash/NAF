@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FITFACTORY - Hard Body Game, Time to Change. Academia de alto desempenho com treinos personalizados.">
+    <title>FITFACTORY - Time to Change</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet" href="css/style.css?v=1.0.17">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">FIT<span class="logo-yellow">FACTORY</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#why-us">Vantagens</a></li>
+            <li><a href="#skills">Especialidades</a></li>
+            <li><a href="#classes">Aulas</a></li>
+            <li><a href="#timeline">Jornada</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a href="#contato" class="nav-btn hero-botao">FREE TRIAL</a>
+
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Abrir Menu">
+            <span class="hamburger-line line-1"></span>
+            <span class="hamburger-line line-2"></span>
+            <span class="hamburger-line line-3"></span>
+        </button>
+    </nav>
+
+    <!-- ===== MOBILE MENU OVERLAY ===== -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#hero" class="mobile-link">Início</a></li>
+            <li><a href="#about" class="mobile-link">Sobre</a></li>
+            <li><a href="#why-us" class="mobile-link">Vantagens</a></li>
+            <li><a href="#skills" class="mobile-link">Especialidades</a></li>
+            <li><a href="#classes" class="mobile-link">Aulas</a></li>
+            <li><a href="#timeline" class="mobile-link">Jornada</a></li>
+            <li><a href="#contato" class="mobile-link">Contato</a></li>
+        </ul>
+        <a href="#contato" class="mobile-nav-btn hero-botao">FREE TRIAL</a>
+    </div>
+
+    <!-- ===== HERO SECTION (GSAP + Typed.js) ===== -->
+    <section class="hero" id="hero">
+        <video autoplay muted loop playsinline id="hero-video">
+            <source src="assets/hero_animacao.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+        <div class="hero-overlay"></div>
+        <div id="hero-canvas"></div>
+        <div class="hero-content">
+            <h2 class="hero-pre-titulo">FITNESS CLUB</h2>
+            <h1 class="hero-titulo">HARD BODY <span class="logo-yellow">GAME</span></h1>
+            <h2 class="hero-subtitulo">
+                TIME TO <span id="typed"></span>
+            </h2>
+            <p class="hero-descricao">A melhor estrutura para o seu desenvolvimento físico. Treine com quem entende e alcance a sua melhor versão.</p>
+            <a href="#classes" class="hero-botao">KNOW MORE</a>
+        </div>
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT US (OUR STORY) ===== -->
+    <section class="sobre" id="about">
+        <div class="sobre-container">
+            <div class="sobre-grid">
+                <div class="sobre-media" data-aos="fade-right">
+                    <span class="subtitulo-secao">Overview Intro</span>
+                    <h2 class="section-titulo" style="text-align: left; margin-bottom: 24px;">OUR STORY</h2>
+                    <div class="story-image-wrapper">
+                        <img src="assets/story.png" alt="Mulher treinando na FitFactory" class="story-img">
+                        <a href="#" class="play-btn" onclick="event.preventDefault(); alert('Iniciando vídeo institucional da FitFactory!');">
+                            <span class="play-icon">▶</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="sobre-texto" data-aos="fade-left" data-aos-delay="200">
+                    <span class="subtitulo-secao">About Us</span>
+                    <h2 class="section-titulo logo-yellow" style="text-align: left; margin-bottom: 24px;">WHO WE ARE</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse in fermentum dolor. Cras convallis, tellus ac tempor lobortis, enim ex rhoncus purus, a bibendum ligula diam nec dolor.</p>
+                    <p>Cras ullamcorper erat nisl, at pretium ante sodales id. Praesent a nibh eget diam pellentesque venenatis non eget diam. Nam in massa metus. Donec porta, ligula non feugiat vulputate, odio leo condimentum sapien, et rhoncus tellus est nec odio.</p>
+                    <a href="#contato" class="hero-botao">READ MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="why-us" id="why-us">
+        <div class="why-us-container">
+            <div class="why-us-grid">
+                <div class="why-us-content" data-aos="fade-right">
+                    <span class="subtitulo-secao">Awesome Features</span>
+                    <h2 class="section-titulo" style="text-align: left; margin-bottom: 32px;">WHY CHOOSE US</h2>
+                    
+                    <div class="features-list">
+                         <div class="feature-item">
+                             <div class="feature-icon">
+                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                                     <path d="M6 3h2v18H6zm10 0h2v18h-2zM3 8h3v8H3zm15 0h3v8h-3zM1 11h2v2H1zm20 0h2v2h-2zM8 11h8v2H8z"/>
+                                 </svg>
+                             </div>
+                             <div class="feature-text">
+                                 <h3>PRO EQUIPMENT</h3>
+                                 <p>Duis sed scelerisque nibh. Fusce efficitur ante sit tincidunt.</p>
+                             </div>
+                         </div>
+                         <div class="feature-item">
+                             <div class="feature-icon">
+                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                     <circle cx="12" cy="12" r="10"></circle>
+                                     <polyline points="12 6 12 12 16 14"></polyline>
+                                 </svg>
+                             </div>
+                             <div class="feature-text">
+                                 <h3>FLEXIBLE TIME</h3>
+                                 <p>Praesent lacinia velit a purus dignissim, ut pretium diam.</p>
+                             </div>
+                         </div>
+                         <div class="feature-item">
+                             <div class="feature-icon">
+                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                     <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                                 </svg>
+                             </div>
+                             <div class="feature-text">
+                                 <h3>CARDIO FIRST</h3>
+                                 <p>Etiam ipsum ligula, molestie at mauris ac, tincidunt dictum elit.</p>
+                             </div>
+                         </div>
+                         <div class="feature-item">
+                             <div class="feature-icon">
+                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                     <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                     <circle cx="12" cy="7" r="4"></circle>
+                                 </svg>
+                             </div>
+                             <div class="feature-text">
+                                 <h3>NINJA COACH</h3>
+                                 <p>Fusce efficitur, ante sit amet sollicitudin tincidunt.</p>
+                             </div>
+                         </div>
+                    </div>
+                </div>
+                
+                <div class="why-us-media" data-aos="fade-left" data-aos-delay="200">
+                    <div class="why-us-image-wrapper">
+                        <img src="assets/choose_us.png" alt="Atleta FitFactory" class="why-us-img">
+                        <div class="why-us-overlay-text">
+                            <h2>WORK OUT</h2>
+                            <h2 class="logo-yellow">RIGHT NOW</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACADEMY SKILLS / ESPECIALIDADES (GSAP animated) ===== -->
+    <section class="skills-section" id="skills">
+        <div class="skills-container">
+            <div class="skills-grid">
+                <!-- Coluna da esquerda: Texto e abas de controle -->
+                <div class="skills-intro" data-aos="fade-right">
+                    <span class="subtitulo-secao">High Performance</span>
+                    <h2 class="section-titulo" style="text-align: left; margin-bottom: 24px;">ACADEMY SKILLS</h2>
+                    <p class="skills-descricao">
+                        A FitFactory leva o seu treinamento ao limite do potencial humano. Nossos programas e treinadores cobrem todas as vertentes necessárias para moldar o seu corpo e mente.
+                    </p>
+                    <p class="skills-subdesc">
+                        Use o seletor abaixo para alternar entre os focos principais da academia e o nível técnico de acompanhamento de nossos especialistas.
+                    </p>
+                    
+                    <!-- Seletores Interativos (Tabs) -->
+                    <div class="skills-tabs">
+                        <button class="skills-tab active" data-tab="focus">
+                            <span class="tab-dot"></span>
+                            ACADEMY FOCUS
+                        </button>
+                        <button class="skills-tab" data-tab="metrics">
+                            <span class="tab-dot"></span>
+                            TRAINER METRICS
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Coluna da direita: Grade de loaders circulares -->
+                <div class="skills-display" data-aos="fade-left" data-aos-delay="200">
+                    <div class="skills-cards-grid">
+                        
+                        <!-- Card 1 -->
+                        <div class="skill-card-widget" data-skill="1">
+                            <div class="circular-progress-wrap">
+                                <svg class="skill-svg" viewBox="0 0 120 120">
+                                    <defs>
+                                        <linearGradient id="gradient-yellow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#FFC300" />
+                                            <stop offset="100%" stop-color="#FF7A00" />
+                                        </linearGradient>
+                                    </defs>
+                                    <circle class="circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="circle-progress" cx="60" cy="60" r="50" stroke="url(#gradient-yellow)"></circle>
+                                </svg>
+                                <div class="skill-percentage-container">
+                                    <span class="skill-num">0</span><span class="percentage-symbol">%</span>
+                                </div>
+                            </div>
+                            <h3 class="skill-label">FORÇA</h3>
+                            <p class="skill-detail">Treinos voltados para hipertrofia e força máxima.</p>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="skill-card-widget" data-skill="2">
+                            <div class="circular-progress-wrap">
+                                <svg class="skill-svg" viewBox="0 0 120 120">
+                                    <circle class="circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="circle-progress" cx="60" cy="60" r="50" stroke="url(#gradient-yellow)"></circle>
+                                </svg>
+                                <div class="skill-percentage-container">
+                                    <span class="skill-num">0</span><span class="percentage-symbol">%</span>
+                                </div>
+                            </div>
+                            <h3 class="skill-label">RESISTÊNCIA</h3>
+                            <p class="skill-detail">Aumento drástico do fôlego e capacidade cardio.</p>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="skill-card-widget" data-skill="3">
+                            <div class="circular-progress-wrap">
+                                <svg class="skill-svg" viewBox="0 0 120 120">
+                                    <circle class="circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="circle-progress" cx="60" cy="60" r="50" stroke="url(#gradient-yellow)"></circle>
+                                </svg>
+                                <div class="skill-percentage-container">
+                                    <span class="skill-num">0</span><span class="percentage-symbol">%</span>
+                                </div>
+                            </div>
+                            <h3 class="skill-label">AGILIDADE</h3>
+                            <p class="skill-detail">Tempo de reação rápido e coordenação motora fina.</p>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="skill-card-widget" data-skill="4">
+                            <div class="circular-progress-wrap">
+                                <svg class="skill-svg" viewBox="0 0 120 120">
+                                    <circle class="circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="circle-progress" cx="60" cy="60" r="50" stroke="url(#gradient-yellow)"></circle>
+                                </svg>
+                                <div class="skill-percentage-container">
+                                    <span class="skill-num">0</span><span class="percentage-symbol">%</span>
+                                </div>
+                            </div>
+                            <h3 class="skill-label">FLEXIBILIDADE</h3>
+                            <p class="skill-detail">Prevenção de lesões e amplitude ideal dos movimentos.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CLASSES ===== -->
+    <section class="classes-section" id="classes">
+        <div style="text-align: center;">
+            <span class="subtitulo-secao">Pro Selected</span>
+            <h2 class="section-titulo">OUR CLASSES</h2>
+        </div>
+        
+        <div class="classes-grid">
+            <div class="class-card card" data-aos="fade-up" data-aos-delay="100">
+                <div class="class-image-container">
+                    <img src="assets/class_cardio.png" alt="Cardio HIIT" class="class-img">
+                </div>
+                <h3>CARDIO HIIT</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse in ferment.</p>
+            </div>
+            
+            <div class="class-card card" data-aos="fade-up" data-aos-delay="200">
+                <div class="class-image-container">
+                    <img src="assets/class_bodybuilding.png" alt="Body Building" class="class-img">
+                </div>
+                <h3>BODY BUILDING</h3>
+                <p>Praesent a nibh eget diam pellentesque venenatis non eget diam. Donec porta.</p>
+            </div>
+            
+            <div class="class-card card" data-aos="fade-up" data-aos-delay="300">
+                <div class="class-image-container">
+                    <img src="assets/class_yoga.png" alt="Hot Yoga" class="class-img">
+                </div>
+                <h3>HOT YOGA</h3>
+                <p>Cras ullamcorper erat nisl, at pretium ante sodales id. Praesent a nibh eget.</p>
+            </div>
+        </div>
+        
+        <div class="classes-btn-container">
+            <a href="#contato" class="hero-botao">MORE CLASSES</a>
+        </div>
+    </section>
+
+    <!-- ===== JORNADA DE EVOLUÇÃO (ROLAGEM HORIZONTAL GSAP) ===== -->
+    <section class="horizontal-section" id="timeline">
+        <div class="horizontal-scroll-wrap">
+            
+            <!-- Bloco de Introdução Principal (que sumirá no final) -->
+            <div class="horizontal-panel intro-panel">
+                <div class="intro-panel-content">
+                    <span class="subtitulo-secao">Evolution Process</span>
+                    <h2 class="section-titulo" style="text-align: left; margin-bottom: 20px;">YOUR EVOLUTION JOURNEY</h2>
+                    <p class="timeline-intro-text">
+                        Descubra as etapas de transformação do seu corpo ao longo de 3 meses de treinamento de alta performance na FitFactory. 
+                    </p>
+                    <p class="timeline-intro-subtext">
+                        Deslize o scroll para o lado e veja os resultados acontecendo passo a passo.
+                    </p>
+                    <div class="scroll-indicator-horizontal">
+                        Role para baixo para iniciar <span class="arrow-blink">➔</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloco do Mês 1 -->
+            <div class="horizontal-panel card-panel">
+                <div class="panel-content">
+                    <div class="panel-num">01</div>
+                    <h3 class="panel-title">MÊS 01: ADAPTAÇÃO & FOCO</h3>
+                    <p class="panel-desc">Foco total no ganho de resistência muscular localizada e adaptação do sistema cardiovascular para suportar cargas mais intensas.</p>
+                    <ul class="panel-features">
+                        <li>✦ Avaliação física completa</li>
+                        <li>✦ Treinos de alta repetição</li>
+                        <li>✦ Ajuste da postura biomecânica</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bloco do Mês 2 -->
+            <div class="horizontal-panel card-panel">
+                <div class="panel-content">
+                    <div class="panel-num">02</div>
+                    <h3 class="panel-title">MÊS 02: HIPERTROFIA ATIVA</h3>
+                    <p class="panel-desc">Aumento progressivo de cargas de treino. Foco na quebra controlada de fibras musculares e otimização nutricional de proteínas.</p>
+                    <ul class="panel-features">
+                        <li>✦ Periodização voltada para força</li>
+                        <li>✦ Foco em falha concêntrica</li>
+                        <li>✦ Introdução de treinos avançados</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bloco do Mês 3 -->
+            <div class="horizontal-panel card-panel">
+                <div class="panel-content">
+                    <div class="panel-num">03</div>
+                    <h3 class="panel-title">MÊS 03: DEFINIÇÃO EXTREMA</h3>
+                    <p class="panel-desc">Foco em treinos de alta intensidade cardiovascular associados à musculação para preservar massa magra e lapidar a definição muscular profunda.</p>
+                    <ul class="panel-features">
+                        <li>✦ Treinos HIIT pós-musculação</li>
+                        <li>✦ Protocolos de queima de gordura</li>
+                        <li>✦ Resultados estéticos visíveis</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CONTATO (FREE TRIAL) ===== -->
+    <section class="contato" id="contato">
+        <div class="contato-container" data-aos="zoom-in">
+            <h2 class="section-titulo" style="margin-bottom: 12px;">GET FREE TRIAL</h2>
+            <p style="margin-bottom: 24px;">Preencha os dados e ganhe um passe livre de 3 dias para experimentar a FitFactory.</p>
+            
+            <form class="trial-form" onsubmit="event.preventDefault(); alert('Parabéns! Seu passe de 3 dias foi gerado e enviado para o seu email!');">
+                <input type="text" placeholder="Seu Nome" required class="trial-input">
+                <input type="email" placeholder="Seu Email" required class="trial-input">
+                <button type="submit" class="hero-botao" style="width: 100%; border: none;">OBTER PASSE GRÁTIS</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>&copy; 2026 FITFACTORY. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- GSAP (Local) -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+
+    <!-- Lenis Smooth Scroll (CDN) -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Seu JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
